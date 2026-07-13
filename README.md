@@ -1,4 +1,4 @@
-# DecodeLabs Frontend Development Internship - Projects
+# DecodeLabs Frontend Development Internship 
 
 ### 🚀 Project-1 Overview
 This repository contains the solution for **Project 1: Static Webpage Design** as part of the DecodeLabs Frontend Development track. The objective of this project is to build a pixel-perfect, highly semantic static layout based on the provided technical wireframe and architectural guidelines.
