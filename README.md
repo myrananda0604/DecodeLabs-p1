@@ -12,3 +12,6 @@ This repository contains the solution for **Project 1: Static Webpage Design** a
 ### 📂 File Structure
 - `index.html` - The semantic structure of the static webpage.
 - `master.css` - The layout engineering stylesheets.
+
+### Live Link
+-https://myrananda0604.github.io/DecodeLabs-p1/
